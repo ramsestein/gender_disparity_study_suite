@@ -1,0 +1,76 @@
+name: DataTestRun
+description: ''
+event_date: null
+location: null
+organizer: null
+paths:
+  videos: videos
+  audio: data/audio
+  audio_normalized: data/audio_normalized
+  diarization: data/diarization
+  transcription: data/transcription
+  gender_classification: data/gender_classification
+  reports: reports
+  logs: logs
+pipeline:
+  audio:
+    sample_rate: 16000
+    channels: 1
+    codec: pcm_s16le
+    apply_noise_reduction: true
+    highpass_freq: 200
+    lowpass_freq: 3000
+    loudnorm_target: -16
+    loudnorm_range: 11
+    loudnorm_peak: -1.5
+  diarization:
+    model: pyannote/speaker-diarization-3.1
+    device: auto
+    hf_token: null
+    expected_speakers: 4
+  transcription:
+    model_size: base
+    language: null
+    device: auto
+    temperature: 0.0
+  gender:
+    f0_threshold: 165.0
+    confidence_threshold: 0.5
+    model_name: alefiury/wav2vec2-large-xlsr-53-gender-recognition-librispeech
+  speaker_registry:
+    enabled: false
+    file: null
+    fuzzy_threshold: 80.0
+  steps:
+  - extract
+  - normalize
+  - diarize
+  - transcribe
+  - classify
+  - report
+stats:
+  modules:
+  - name: effect_sizes
+    enabled: true
+    params: {}
+  - name: gender_bias
+    enabled: true
+    params: {}
+  - name: interruption
+    enabled: true
+    params: {}
+  - name: regression
+    enabled: true
+    params: {}
+  - name: clustering
+    enabled: false
+    params: {}
+  - name: mixed_effects
+    enabled: false
+    params: {}
+  - name: bayesian
+    enabled: false
+    params: {}
+  output_format: all
+  generate_markdown: true
+  generate_plots: true

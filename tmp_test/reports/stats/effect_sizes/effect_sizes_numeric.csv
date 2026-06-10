@@ -1,0 +1,3 @@
+variable,test_type,mean_male,mean_female,difference,effect_size,ci_lower,ci_upper,magnitude
+duration,Hedges' g,3.0,3.0,0.0,0.0,-0.2936,0.2936,negligible
+overlap_duration,Hedges' g,0.0,0.0,0.0,0.0,-0.2936,0.2936,negligible

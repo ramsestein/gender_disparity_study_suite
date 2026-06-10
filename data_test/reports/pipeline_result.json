@@ -1,0 +1,22 @@
+{
+  "project_name": "DataTestRun",
+  "started_at": "2026-06-10T18:32:18.227344",
+  "finished_at": "2026-06-10T18:33:48.246009",
+  "duration_seconds": 90.02,
+  "overall_status": "success",
+  "steps": [
+    {
+      "step_name": "consolidate",
+      "status": "success",
+      "processed": 1,
+      "skipped": 0,
+      "failed": 0,
+      "duration_seconds": 90.02,
+      "details": {
+        "total_audios": 1
+      },
+      "errors": [],
+      "output_files": []
+    }
+  ]
+}

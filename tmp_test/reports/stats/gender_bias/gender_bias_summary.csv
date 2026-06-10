@@ -1,0 +1,6 @@
+metric,male_count,female_count,male_pct,female_pct,u_statistic,pvalue,male_median,female_median,difference
+interventions,67.0,133.0,33.5,66.5,,,,,
+total_duration,201.0,399.0,33.5,66.5,,,,,
+duration_mannwhitney,,,,,4455.5,1.0,3.0,3.0,
+overlap_rate,0.0,0.0,,,,,,,0.0
+unique_turns,50.0,50.0,,,,,,,

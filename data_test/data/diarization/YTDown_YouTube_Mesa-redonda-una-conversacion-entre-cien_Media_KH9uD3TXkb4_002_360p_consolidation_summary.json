@@ -1,0 +1,32 @@
+{
+  "audio": "YTDown_YouTube_Mesa-redonda-una-conversacion-entre-cien_Media_KH9uD3TXkb4_002_360p",
+  "detected": 8,
+  "expected": 4,
+  "merged_speakers": [
+    {
+      "original": "SPEAKER_07",
+      "consolidated": "SPEAKER_00"
+    },
+    {
+      "original": "SPEAKER_06",
+      "consolidated": "SPEAKER_00"
+    },
+    {
+      "original": "SPEAKER_05",
+      "consolidated": "SPEAKER_00"
+    },
+    {
+      "original": "SPEAKER_03",
+      "consolidated": "SPEAKER_02"
+    },
+    {
+      "original": "SPEAKER_02",
+      "consolidated": "SPEAKER_03"
+    },
+    {
+      "original": "SPEAKER_04",
+      "consolidated": "SPEAKER_00"
+    }
+  ],
+  "method": "agglomerative_clustering_cosine"
+}

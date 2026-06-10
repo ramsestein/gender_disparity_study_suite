@@ -1,0 +1,4 @@
+variable,test_type,rate_male,rate_female,difference,effect_size,magnitude
+has_overlap,Cramer's V,0.0714,0.2123,-0.1409,0.1595,small
+interrupts_previous,Cramer's V,0.0833,0.2055,-0.1221,0.1325,small
+interrupted_by_next,Cramer's V,0.0714,0.2123,-0.1409,0.1595,small

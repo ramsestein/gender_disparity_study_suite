@@ -1,0 +1,231 @@
+intervention_id,start_time,end_time,duration,speaker,gender,gender_confidence,text,has_overlap,overlap_duration,interrupts_previous,interrupted_by_next,turn_number
+1,6.22,19.39,13.17,SPEAKER_07,female,0.999,"Muchas gracias a los tres. Seguro que la charla de Ana y la tenemos como lejaremos, escucha esta mañana que yo me iba poniendo aquí todas mis preguntas, pero bueno voy a dejaros a vosotros si tenéis alguna y si no rompo el hielo yo.",True,6.72,False,True,1
+2,12.67,13.46,0.79,SPEAKER_00,male,0.999,Reynoldsım tutus помягṇ<|ur|>,False,0.0,True,False,2
+3,20.55,21.65,1.1,SPEAKER_07,female,0.999,que leis a embetar alguno.,False,0.0,False,False,3
+4,23.62,26.04,2.42,SPEAKER_07,female,0.999,Nos dijeron que hacía muchas preguntas que lo sepáis.,False,0.0,False,False,3
+5,26.37,27.59,1.22,SPEAKER_06,female,0.999,¡zugean!,True,1.07,False,True,4
+6,26.52,31.62,5.1,SPEAKER_07,female,0.999,"y hay muchas preguntas en todas las sesiones, pero como entiendo que así para romper el hielo voy a empezar con una",False,0.0,True,False,5
+7,31.84,51.99,20.15,SPEAKER_07,female,0.999,"que, claro, yo soy oído toda la mañana, como que la importancia de los datos, que hay muchos datos, o sea que no solo es la genética, que es la genética, que es el entorno, que es el estilo de vida, que es lo que comemos, yo siempre pienso a mi madre mía, habré comido bien hasta ahora, cuando soy oigo, pero claro, al final, todos esos datos, porque la secuenciación genética.",False,0.0,False,False,5
+8,52.23,57.24,5.01,SPEAKER_07,female,0.999,"entiendo que se hace, que es muy barata, ahí está toda mi genética.",False,0.0,False,False,5
+9,57.91,59.38,1.47,SPEAKER_07,female,0.999,que mi primera pregunta es...,False,0.0,False,False,5
+10,60.21,76.53,16.32,SPEAKER_07,female,0.999,"donde estás a información, está en la historia clínica, no está, ¿vale? Esta es la primera pregunta. Esa secuencia genética, que cuesta 300 euros, donde está. Y luego, ¿cómo se puede medir o cómo se puede incluir toda esa información del entorno que lo veo mucho más complicado?",True,13.49,False,True,5
+11,63.04,63.06,0.02,SPEAKER_05,female,0.999,,False,0.0,True,False,6
+12,63.08,63.24,0.16,SPEAKER_05,female,0.999,,False,0.0,False,False,6
+13,77.88,79.75,1.87,SPEAKER_07,female,0.999,Aquí dejo esta primera pregunta.,False,0.0,False,False,7
+14,80.79,85.71,4.92,SPEAKER_01,male,0.999,En cuanto a la informació genètica de cara a hospitales.,False,0.0,False,False,8
+15,86.09,103.05,16.96,SPEAKER_01,male,0.999,"Realmente, no te sabría, donde estáis información genética, porque todos los pacientes que se incorporan a un estudio clínico, observación o etal, estarán metidos en un servidor que no es accesible.",False,0.0,False,False,8
+16,103.47,115.79,12.32,SPEAKER_01,male,0.999,"Hi ha una plataforma de la comunitat Madrid, que se llama Cemag, però no sé si ha arrancado ja o no, donde la idea és que se centralice tota la informació genètica de los pacientes de la comunitat Madrid.",False,0.0,False,False,8
+17,116.11,151.6,35.49,SPEAKER_01,male,0.999,"e compositoriridades se può acceder ai. Por ejemplo, si ya tenemos el genoma, el exoma de un paciente y está en esa base de datos y nos piden a nosotros que vamos un análisis farmaco genético em vez de repetirlo y hacerletal y directamente, a ver si tienes información ya recogida y hacer l'informe. Entonces es algo que se está montando y se que ha empezado, pero ha empezado sobretodo con cosas de cáncer, de tumores y se van acumulando ai. Esta idea es que todos los análisis farmacoge néticos que nos trabalhamos haciendo poderlo subir también.",False,0.0,False,False,8
+18,153.12,161.73,8.61,SPEAKER_05,female,0.999,"Bueno, jo sí, Ana comentava el projecto impact de màxima personalizada, però també han iniciatives també europeus. O sigui...",False,0.0,False,False,9
+19,162.76,230.04,67.28,SPEAKER_05,female,0.999,"Imaginemos que cualquier paciente llega a la hospital e, emutaciones asociadas por disposiciones o mutaciones farmacogeonéticas, farmacogeonómicas aparecen a historia artística como texto libre. Eu vou comentar como esta paciente tem esta mutación, pero no está estructurado. Imagina-se, somos máquinas, e queremos analizar, é sordato. Está ver como lo vamos analizar. El proyecto impacte, en el 3-ge, es el que trabajamos, es el impacto de Ita, que no podemos tener. Necesitamos ligar la información clínica, la imagen del paciente, y la historia clínica en uno para que ese sistema se integre de alguna manera, y lo que se está desarrollando, sin infraestructuras, sin métodos que analizan de manera automática, la historia clínica, los datos genómicos, y ya no solo un gen, sino todo el perfil molecular y las imágenes que estén asociadas. Esto como comentas es un proyecto que está ya 3 años, ya hay infraestructura a lo que falta, es como implementarlo, como implementarlo, y sobretodo también.",False,0.0,False,False,9
+20,230.64,254.03,23.39,SPEAKER_05,female,0.999,"como formar a los clínicos, entender esa información, porque tu puedes tener esos datos, pero, sin nada, te dice que significa que esa es una importante. Y yo creo que, en cinco años, está implementado realmente, pero a mí está desregado, no son datos que ahora mismo estén unidos, unos a otros.",False,0.0,False,False,9
+21,254.03,274.92,20.89,SPEAKER_06,female,0.999,"I també no heu de olvidar la harmonització de los datos, que és perquè cada uno recogui los datos, no? Això també en vosaltres està trabajando mucho en el impacte d'ata. Que todos los datos se recogran de la misma manera para que de alguna manera se puedan posteriormente juntar. I que... És molt complej, jo crec que és súper complar.",True,3.0,False,True,10
+22,271.92,272.92,1.0,SPEAKER_05,female,0.999,así yesatta,False,0.0,True,False,11
+23,274.54,305.33,30.79,SPEAKER_05,female,0.999,"El clínico está tan ocupado, reendo que a veces pone el cáncer de mamá, acá mamá, mamá. Cada uno pone lo que quiera. Y el dos llega ahí y dice, bueno, ¿y ahora cómo lo hacemos? ¿Cómo están darizar? Entonces, este progreso, lo que al final es que lo que permite es que la información esté cada vez más estructurada para poder... Sí, que máquinas pueden extraer y a darlo y a ayudarlo al diagnóstico. Pero ahora mismo no hay... Ahora mismo es un poco caos. Çel.",True,0.82,False,True,11
+24,304.51,318.01,13.5,SPEAKER_06,female,0.999,"Jo crec que és una de les barretes que era el que es comentava, en particular, que era un poc també facilitar-li el clínico com transmitir-les a la informació perquè no s'hagués de fer el estudi, sinó simplement de ser l'indiqui que devia fer.",False,0.0,True,False,12
+25,319.17,319.96,0.79,SPEAKER_06,female,0.999,y los ojos.,False,0.0,False,False,12
+26,319.96,320.2,0.24,SPEAKER_07,female,0.999,,False,0.0,False,False,13
+27,320.2,320.32,0.12,SPEAKER_06,female,0.999,,False,0.0,False,False,14
+28,320.32,325.53,5.21,SPEAKER_07,female,0.999,"conozco, porque claro, vosotros estáis, digo yo un médico cualquiera de un centro de la circunción primaria.",True,3.19,False,True,15
+29,322.34,322.98,0.64,SPEAKER_06,female,0.999,Yeah don't worry.,False,0.0,True,False,16
+30,326.38,342.53,16.15,SPEAKER_07,female,0.999,"El sabe qué tipo de datos son necesarios para que luego podáis se pueda hacer ese análisis o hay alguna formación dirigida en médicos. Esto con la línea de lo que hablamos tanto, de la necesidad de la formación a los médicos o a los futuros profesionales. Creo que parte de la formación sería esa también.",False,0.0,False,False,17
+31,342.53,367.91,25.38,SPEAKER_05,female,0.999,"Sí, sí. Sí, jo crec que no hi ha... Todos, no sé si hem dedicat una formació especialitzada, però a d'acord, hi ha que arribar, és, per exemple, quan no està estudiant la licenciatura, a mi, a la medicina o genètica, que és tot que està escoltant. Us hi ha uns quantos anys, hi ha gent que jo crec que no té... no té coneixement, no s'ha presentat... No, penes. I, per tant, no sabeu què fer amb ell.",False,0.0,False,False,18
+32,368.46,429.55,61.09,SPEAKER_05,female,0.999,"Hi ha uns terc genètics que no es pot fer por 100 dólares, que va ser 23 a mi, se llama un escopet xalasalibas, va a un empresamericana i te dice, té tota la informació acerca de si t'he prioritzat el ISO, o està molt bé, o que ancestros té, el siglos us ha molta gent que a vegades no ho posaran, ho són adaptats i no sabe molt bé que origen té. Hace unos años, quan et ho la fies, te podria dar las predisposiciones, disfraigar el SEMER, si vas a tener determinades enfermedades. Afinarse decidió que la estona pressamericana que lo podria dar a ser visió a la Universitat Mundial, la FEDA, la FUTDRACAMINISTRATION, decidió que era legal que pudiesen mostrar de esos datos, porque la gente llegaba al clínico, y le decía, mira, que tengo esta mutación, y me está en el lluit de la lluita ligada, que me da una predisposición al SEMER, y eso es que llega uno que el clínico se interpretara, lo hago sobre todo que hacer con eso.",False,0.0,False,False,18
+33,429.82,440.0,10.18,SPEAKER_07,female,0.999,"Yo os iba a preguntar un poco con esta línea que yo no sé qué opináis vosotros, pero antes cuando estaba hablando del cancer de mamá, dices que con el programa que está disponiendo en marcha, la idea es como identificar.",False,0.0,False,False,19
+34,440.28,447.13,6.85,SPEAKER_07,female,0.999,que mujeres van a tener esa prodisposición a desarrollar cancer de mamá. Así no ha preguntado al público en general. ¿A quién esos gustaría saber?,False,0.0,False,False,19
+35,447.89,454.59,6.7,SPEAKER_07,female,0.999,"Si vaig estar dispuestos a tenir una enfermedad o no, s'ha de gustar i a tenir aquesta informació.",False,0.0,False,False,19
+36,455.25,455.94,0.69,SPEAKER_07,female,0.999,a todos,False,0.0,False,False,19
+37,456.33,456.94,0.61,SPEAKER_06,female,0.999,"No, this is not...",True,0.14,False,True,20
+38,456.8,458.41,1.61,SPEAKER_07,female,0.999,No hay nadie que no le gustaría.,False,0.0,True,False,21
+39,462.1,466.34,4.24,SPEAKER_06,female,0.999,"Claro, ese acciónable, eso era un poco lo que habíamos discutido. Claro.",True,3.9,False,True,22
+40,462.44,463.01,0.57,SPEAKER_07,female,0.999,,False,0.0,True,False,23
+41,465.81,480.33,14.52,SPEAKER_07,female,0.999,"Y si nunca, porque digo, al mejor yo tengo predisposición a tener cáncer de mamá, pero no lo voy a tener nunca en mi vida. Y voy a vivir un poco a goberada toda la vida pensando, es que a lo mejor, digo, que esto es un tema muy debatible, que creo que en estos programas que...",False,0.0,False,False,23
+42,480.68,485.2,4.52,SPEAKER_01,male,0.999,"pero ahí lo ha apuntado muy bien ella, el decir, si tiene cura o no tiene cura",False,0.0,False,False,24
+43,485.2,486.93,1.73,SPEAKER_06,female,0.999,Si puc fer alguna cosa...,True,1.41,False,True,25
+44,485.52,486.0,0.48,SPEAKER_01,male,0.999,if you can.,False,0.0,True,False,26
+45,486.37,499.83,13.46,SPEAKER_01,male,0.999,"Porque, por ejemplo, en los últimos años se ha avanzado muchísimo en el diagnóstico, la identificación de los pacientes se van a tener al CEMER.",False,0.0,False,False,26
+46,500.63,502.53,1.9,SPEAKER_01,male,0.999,Yo ahí es que no quiero saberlo.,False,0.0,False,False,26
+47,503.29,505.45,2.16,SPEAKER_01,male,0.999,seguro cualquier otra cosa en la que pueda hacer algo,False,0.0,False,False,26
+48,506.43,508.64,2.21,SPEAKER_01,male,0.999,"Perfecto, pero bueno, hay mayor que...",False,0.0,False,False,26
+49,509.39,512.32,2.93,SPEAKER_01,male,0.999,para que se me aparezca cinco años después.,False,0.0,False,False,26
+50,512.88,516.78,3.9,SPEAKER_01,male,0.999,"pero voy a vivir 30 sabiendo que vea no, no hay cosas en...",True,0.58,False,True,26
+51,516.2,516.81,0.61,SPEAKER_06,female,0.999,啊,False,0.0,True,False,27
+52,516.81,516.84,0.03,SPEAKER_01,male,0.999,,False,0.0,False,False,28
+53,516.84,614.53,97.69,SPEAKER_06,female,0.999,"El tema del càncer de mama, tu vas a poner las medidas, porque si tienes una mayor predisposición, el seguimiento en vez de ser cada dos años, como vas a empezar, quizás antes los screenings, vas a empezar a hacer temas,ografías, y de alguna manera, aunque lo desarroyes, lo vas a encontrar o identificar en estadios precoces y que evidentemente tiene escura. Otro punto importante es que de esta manera, puedes modificar los factores de riesgo que son modificables, como puede ser, por ejemplo, el estilo de vida, quizás puedas dejar de fumar, puedas no intentar tener obesidad, porque son factores de riesgo que se añaden al saco del riesgo. Tu genética no es modificable, o sea, no puedes hacer nada con ellos lo que tienes y es tu riesgo, pero los otros factores que son modificables, puedes ir a donde añadía el punto de ser poner al paciente como partícipe de su salud. Tú tienes este riesgo, y por lo tanto, si incorporas hábitos saludables, pueden suceder que ese riesgo sea mi ferior porque estás mejorando la otra parte de los modificables, igual que en enfermo cardiovasculares, y ahora mismo te lo dicen. Uy, tiene esta veo que tienes mucho riesgo, no puedes preguntar de esta genética, sino pues porque tienes, o sea, la atención muy alta, o tienes los triglicéritos, triglicéritos altísimos, entonces te dicen, bueno, pues, disminuir la dieta, hacercicio, esto está de tu mano, pues de la misma manera, pues, el cáncer de mama, o bueno, en...",True,97.67,False,True,29
+54,516.86,517.77,0.91,SPEAKER_01,male,0.999,en el tema del car...,False,0.0,True,False,30
+55,564.42,565.6,1.18,SPEAKER_00,male,0.999,,False,0.0,False,False,31
+56,614.53,645.75,31.22,SPEAKER_05,female,0.999,"Actual, Angelina Joliis Hold, sungue en el appeal al 13 d'estreja 18 años que replaceen el perfil Angelina, i recorden la recart Es que a mi me pongo a pasar también, y eso me ha de referir. Y que lo comentabas, es la prevención, lo que en muchos casos.",True,31.2,False,True,32
+57,614.55,615.01,0.46,SPEAKER_06,female,0.999,,False,0.0,True,False,33
+58,621.44,622.06,0.62,SPEAKER_00,male,0.999,"Me estás enamorian cuando el apl ID por Aware, pero desblońahaha, sed đã que 보여 dormía%, pero él como gratis müsió ver han liberado. Successaba seroba. Te voyKing y abre los monitores que están necesitor�as",False,0.0,False,False,34
+59,640.42,641.91,1.49,SPEAKER_07,female,0.999,‫האדר יפה. ‫-האדר יפה.,False,0.0,False,False,35
+60,643.42,643.44,0.02,SPEAKER_07,female,0.999,,False,0.0,False,False,35
+61,643.47,643.49,0.02,SPEAKER_07,female,0.999,,False,0.0,False,False,35
+62,645.75,652.03,6.28,SPEAKER_07,female,0.999,"tiene que ver con la herencia genética, o sea que hay enfermedades, que son genéticas, no genéticas, entonces ya pensó.",True,1.74,False,True,35
+63,650.29,650.46,0.17,SPEAKER_06,female,0.999,right.,False,0.0,True,False,36
+64,650.49,650.63,0.14,SPEAKER_06,female,0.999,0...,False,0.0,False,False,36
+65,652.03,673.63,21.6,SPEAKER_06,female,0.999,"Yo más vale prevenir que, claro, en el caso de Angelina de Lí, era aportadora de una mutación en un género de recía, que es un género de alta predisposición. Y por lo tanto, tenía un gran riesgo a desarrollar. Taba en dentro de la distribución lo que he puesto en el final del final del alto riesgo. Entonces, bueno, pues ella decidió tomar estas medidas profiláticas.",True,20.47,False,True,36
+66,653.16,653.45,0.29,SPEAKER_07,female,0.999,preparatory or,False,0.0,True,False,37
+67,673.63,719.02,45.39,SPEAKER_05,female,0.999,"i amb respecte, per exemple, a l'Azheimer, perquè a mi em va fer que aquests partits amb el país perquè a una altra no va haver variant que associat a l'Azheimer. I, de nou, va tenir aquesta a la pregunta. Imaginem, jo no vull saber, no té cura, i no vull saber a la màgina 3 o per les temes esticos. Però no crec que també em forçen... Estic molt polèmica, i jo és molt advocat. Si jo forçes saber què és el percentatge de la gent, que va desenvolupar l'Azheimer, no activaríem un incente i variaríem més el estudi de l'Azheimer. I per aprofitar-ho. És com el Covid. Covid a final ho va venir. En dos o tres anys teníem una o tal, jo ho va ser, diu. Si jo ho provo.",True,10.76,False,True,38
+68,708.26,709.96,1.7,SPEAKER_06,female,0.999,있습니다 functioning,False,0.0,True,False,39
+69,709.96,710.67,0.71,SPEAKER_00,male,0.999,no preservative.,False,0.0,False,False,40
+70,711.68,711.99,0.31,SPEAKER_00,male,0.999,a collar.,False,0.0,False,False,40
+71,711.99,712.05,0.06,SPEAKER_01,male,0.999,,False,0.0,False,False,41
+72,712.05,712.29,0.24,SPEAKER_00,male,0.999,,False,0.0,False,False,42
+73,718.18,719.24,1.06,SPEAKER_01,male,0.999,el elayaje en ropa todolo,True,0.22,False,True,43
+74,719.02,719.95,0.93,SPEAKER_06,female,0.999,有力 sud,True,0.71,True,True,44
+75,719.24,719.26,0.02,SPEAKER_05,female,0.999,,False,0.0,True,False,45
+76,719.95,719.97,0.02,SPEAKER_05,female,0.999,,False,0.0,False,False,45
+77,719.97,720.63,0.66,SPEAKER_01,male,0.999,这 الله辣到刓進了,True,0.09,False,True,46
+78,720.54,720.56,0.02,SPEAKER_05,female,0.999,,False,0.0,True,False,47
+79,720.56,720.59,0.03,SPEAKER_06,female,0.999,,False,0.0,False,False,48
+80,720.59,720.61,0.02,SPEAKER_05,female,0.999,,False,0.0,False,False,49
+81,720.61,727.31,6.7,SPEAKER_06,female,0.999,Però això es posa a estimar la frecuencia en tu població en aquesta variante en particular. Se suone caumenta o s'ha...,True,6.68,False,True,50
+82,720.63,720.66,0.03,SPEAKER_05,female,0.999,,False,0.0,True,False,51
+83,720.66,720.68,0.02,SPEAKER_01,male,0.999,,False,0.0,False,False,52
+84,720.68,720.69,0.01,SPEAKER_05,female,0.999,,False,0.0,False,False,53
+85,720.69,720.71,0.02,SPEAKER_01,male,0.999,,False,0.0,False,False,54
+86,727.31,728.04,0.73,SPEAKER_05,female,0.999,in the world.,True,0.7,False,True,55
+87,727.34,727.97,0.63,SPEAKER_06,female,0.999,that's a good guy,False,0.0,True,False,56
+88,728.04,728.19,0.15,SPEAKER_06,female,0.999,,False,0.0,False,False,56
+89,728.19,737.25,9.06,SPEAKER_05,female,0.999,"Forfaria aquesta que tu havies de perfil genètic per com us de investigació, per exemple, per tenir un porgant. Donaràs vostra genoma.",False,0.0,False,False,57
+90,737.25,740.81,3.56,SPEAKER_06,female,0.999,sin anonymizado o sin que se sepa amigados.,True,1.25,False,True,58
+91,739.56,741.06,1.5,SPEAKER_05,female,0.999,Veig cabellà de fa dec Laser Park i poso cap de la ciutadania de l'σι delancies.,False,0.0,True,False,59
+92,742.56,751.81,9.25,SPEAKER_06,female,0.999,"Bueno, decir que, por ejemplo, en la Corte de Data de Impact, en la Corte que se está recogiendo, se está recogiendo voluntarios en centros de salud de España. Sí, está.",True,0.98,False,True,60
+93,750.83,754.38,3.55,SPEAKER_07,female,0.999,"Sí, sí. Jo vull un poco más atrás, fàiem des de les...",False,0.0,True,False,61
+94,755.39,772.23,16.84,SPEAKER_07,female,0.999,"¿Qué riesgo puede tener que yo comparta mis datos? Porque al final digo como pacientes, ¿no? Enciende que muchos de lo que estáis aquí dice, yo como paciente, me hacen una secuencia genética y digo, si puedo aportar a la ciencia, muchos que ríamos a aportar o no.",False,0.0,False,False,61
+95,773.46,776.7,3.24,SPEAKER_07,female,0.999,¿Qué riesgos tienen que yo de esos datos que pueden hacer con ellos?,False,0.0,False,False,61
+96,777.02,778.26,1.24,SPEAKER_07,female,0.999,Que res us creix.,True,0.43,False,True,61
+97,777.83,784.58,6.75,SPEAKER_05,female,0.999,"A alguien que diga que crei... Se ha vist ho gata calla, no? Eso vi vol que... Però què res, com creis?",False,0.0,True,False,62
+98,788.5,790.34,1.84,SPEAKER_06,female,0.999,es exactamente.,True,0.42,False,True,63
+99,789.92,790.25,0.33,SPEAKER_03,male,0.977,,False,0.0,True,False,64
+100,790.34,790.46,0.12,SPEAKER_03,male,0.977,,False,0.0,False,False,64
+101,790.96,791.28,0.32,SPEAKER_03,male,0.977,,False,0.0,False,False,64
+102,795.25,797.04,1.79,SPEAKER_06,female,0.999,No te aseguras.,False,0.0,False,False,65
+103,797.46,802.02,4.56,SPEAKER_06,female,0.999,"Eso no, aquí pero sí, eso es una de los principales de serierros.",False,0.0,False,False,65
+104,802.02,818.52,16.5,SPEAKER_05,female,0.999,"O Black Mirror, veis visto Black Mirror, a mena, hula mucho con eso, tenez, e es que ya esta te pudir bien socialmente amorosamente o no, un poco, dame como no solo interacción con tus likes y tal, sino que a lo mejor la propia...",True,16.49,False,True,66
+105,802.03,802.05,0.02,SPEAKER_06,female,0.999,,False,0.0,True,False,67
+106,802.08,802.34,0.26,SPEAKER_06,female,0.999,,False,0.0,False,False,67
+107,819.5,822.91,3.41,SPEAKER_07,female,0.999,y lo retroestó en la área y suestro hacía en mano alzada.,True,3.36,False,True,68
+108,819.55,820.29,0.74,SPEAKER_05,female,0.999,Yo repro go',False,0.0,True,False,69
+109,823.56,825.94,2.38,SPEAKER_07,female,0.999,Doraría vuestra información.,False,0.0,False,False,70
+110,826.35,827.31,0.96,SPEAKER_07,female,0.999,para la ciencia.,False,0.0,False,False,70
+111,831.19,840.84,9.65,SPEAKER_05,female,0.999,"El tema és que, quan el perfil genòmic, podrem saber on és el còdic posar. Això és el pel·líeu. Estem en una...",True,2.17,False,True,71
+112,838.67,844.34,5.67,SPEAKER_06,female,0.999,"De hecho, una publicación hace poco de alguien que arrestaron.",False,0.0,True,False,72
+113,845.0,915.18,70.18,SPEAKER_06,female,0.999,"Perquè no sé... no m'acuerdo de lesие.不過 sewing ça un 콘岩ena d'I演 xg en un clic, o en un robot i, per fantasja, i heureusement handlar gratitude, no estava a l'ского pr� Sedara. Moltesrelles, em hem entropy que s'han fet d' housedò たip thôiment. Aqua l'efici... Daem preparatgin els excel·lents, és si no és sokany. Sí, no en la l'esquerra o no m'agrada. Llavors, finalment i aconseguir-ho a la persona o... Perquè en contra de l'estudio, en contra de l'estudio, que era exactament igual que estava en el... en el escenat el crimen i, per tant, i finalment, l'ha restat. No estava fichat, però, com es havia fet, aquest estudi filosgenètic de què comentava fàtima de que aquestes al consumidor, estava sugenomaï, doncs, bueno, el riesgó també pudeu ser que, en un moment, si que es pudeu, pudeu... no sé, a acusar d'un crimen, perquè està tu d'aneir en l'estena d'un crimen.",True,44.2,False,True,72
+114,870.98,873.06,2.08,SPEAKER_05,female,0.999,Ioshőheim�� Those stories per a ikke un llalíment sóc de cor viol AM Maria Maria hm,False,0.0,True,False,73
+115,874.34,877.58,3.24,SPEAKER_05,female,0.999,"¿Cuál es algo así? Sí, no, no es la inquestoria, no me rio donde...",False,0.0,False,False,73
+116,913.9,914.3,0.4,SPEAKER_05,female,0.999,,False,0.0,False,False,73
+117,915.18,935.06,19.88,SPEAKER_05,female,0.999,"De hecho, la policia científica, que també és un carrerón superinteressant de hacer, o sigui, un laboratori policia científica, molt important, també ni a qui en Madrid, i jo és perfil, genèticament, i, com veig, és de ser-hi en l'Aspèl·li, però que és que no, però és així, i, per no ser-ho tema forenséssino, també és molt interessant.",True,19.76,False,True,73
+118,915.3,916.07,0.77,SPEAKER_06,female,0.999,Greveacho?,False,0.0,True,False,74
+119,929.52,931.19,1.67,SPEAKER_06,female,0.999,"que no, pero sí que sea.",False,0.0,False,False,74
+120,934.18,937.32,3.14,SPEAKER_06,female,0.999,Es muy interesante lo del tema de la Forenza es cierto.,False,0.0,False,False,74
+121,937.32,937.37,0.05,SPEAKER_05,female,0.999,,False,0.0,False,False,75
+122,937.37,940.68,3.31,SPEAKER_06,female,0.999,te lleva muchos años haciendo este tipo de cosas.,False,0.0,False,False,76
+123,940.95,941.17,0.22,SPEAKER_06,female,0.999,,False,0.0,False,False,76
+124,941.59,942.18,0.59,SPEAKER_06,female,0.999,And listen to your<|no|>,False,0.0,False,False,76
+125,942.6,952.52,9.92,SPEAKER_07,female,0.999,"y Luis una pregunta, ¿a ciente me ha llogado que te escuchaba? Es veras, que es para cetámole y buprofeno, ¿no? Seguro que hay algunos aquí en el vestiente, cuando le duele la cabeza, aquí en toma para cetámole.",False,0.0,False,False,77
+126,954.14,955.53,1.39,SPEAKER_07,female,0.999,y quien toma el profe no.,False,0.0,False,False,77
+127,956.03,956.07,0.04,SPEAKER_07,female,0.999,,False,0.0,False,False,77
+128,956.07,956.88,0.81,SPEAKER_05,female,0.999,Jej ma 5 od.,False,0.0,False,False,78
+129,956.88,958.75,1.87,SPEAKER_07,female,0.999,i perquè et demanés una cosa a l'altra.,False,0.0,False,False,79
+130,959.97,959.98,0.01,SPEAKER_02,male,0.999,,False,0.0,False,False,80
+131,963.66,963.73,0.07,SPEAKER_02,male,0.999,,False,0.0,False,False,80
+132,963.78,968.67,4.89,SPEAKER_02,male,0.999,"Here, yes.",True,4.64,False,True,80
+133,964.03,964.1,0.07,SPEAKER_07,female,0.999,,False,0.0,True,False,81
+134,964.25,964.32,0.07,SPEAKER_07,female,0.999,,False,0.0,False,False,81
+135,969.69,975.9,6.21,SPEAKER_07,female,0.999,"Y a alguien como predece a Luis que le siente mejor uno que otro. Esa que digas, que cuando me tomó, no sé qué, no me hacé nada.",False,0.0,False,False,81
+136,976.62,978.11,1.49,SPEAKER_07,female,0.999,No te has de diferencia.,False,0.0,False,False,81
+137,979.29,986.68,7.39,SPEAKER_07,female,0.999,Y os habéis planteado alguna vez que esto pudiera ser por algo que ha contado Luis o simplemente porque me sienta mejor una cosa u otra.,False,0.0,False,False,81
+138,986.97,988.89,1.92,SPEAKER_03,male,0.977,No me lo había planteado la verdad.,False,0.0,False,False,82
+139,989.31,996.67,7.36,SPEAKER_07,female,0.999,"y esto se hace reflexionar, o sea, de cara a la farmaco genómica o la farmaco genética, ya me hace la farmaco genómica.",False,0.0,False,False,83
+140,997.16,998.2,1.04,SPEAKER_07,female,0.999,NOOOOO,False,0.0,False,False,83
+141,998.63,1001.85,3.22,SPEAKER_07,female,0.999,os parece aplicable a vosotros como pacientes.,False,0.0,False,False,83
+142,1002.03,1002.68,0.65,SPEAKER_07,female,0.999,Do come on.,False,0.0,False,False,83
+143,1003.1,1003.99,0.89,SPEAKER_07,female,0.999,Ahora mismo.,False,0.0,False,False,83
+144,1005.04,1008.18,3.14,SPEAKER_07,female,0.999,"La pondría, la pedirías, a un médico, la pedirías.",False,0.0,False,False,83
+145,1008.6,1016.21,7.61,SPEAKER_03,male,0.977,"Sí, a mi me pareció muy interesante que habéis dicho que podías pedir que habían metido en la cartera unas pruebas.",False,0.0,False,False,84
+146,1016.88,1033.46,16.58,SPEAKER_03,male,0.977,"que me parece que todo el mundo deberíamos saber que eso está disposición del paciente, porque si por lo que sea el profesional de tu centro de salud no lo conoce, es el olvidar que tú te puedes hacer esas pruebas, pues está en tu eres hecho pedirlas y te puedes salvar la vida, pedirlas, eso ya te puede venir bien, entonces.",False,0.0,False,False,84
+147,1034.0,1035.51,1.51,SPEAKER_03,male,0.977,Claro mi gente me parece súper interesante de esaJUN,False,0.0,False,False,84
+148,1035.51,1056.09,20.58,SPEAKER_01,male,0.999,"En realitat, el que les puc pedir és el médico. Sí, però és el que té que conèixer que existen. Claro. Doncs tenim un labor formatiu molt interessant que fem, per fer, per fer que tots els nens sepan al menos, que és el que s'hi pot fer, i que deuen fer, en aquest cas.",True,20.54,False,True,85
+149,1035.55,1035.92,0.37,SPEAKER_03,male,0.977,Thank you very much.,False,0.0,True,False,86
+150,1045.49,1045.52,0.03,SPEAKER_07,female,0.999,,False,0.0,False,False,87
+151,1045.56,1045.59,0.03,SPEAKER_06,female,0.999,,False,0.0,False,False,88
+152,1045.59,1046.08,0.49,SPEAKER_07,female,0.999,Difference?,False,0.0,False,False,89
+153,1056.37,1073.3,16.93,SPEAKER_07,female,0.999,"También hay Luis, estoy de acuerdo que si el paciente te lo pide ya se provoca. O sea, si también hacemos un alabor de concienciación a la población, y agrega a tu médico y le hice, ¿me han no? Hay unas pruebas arracogenómicas que me puede hacer, claro, ya al final.",True,11.88,False,True,89
+154,1061.42,1061.96,0.54,SPEAKER_01,male,0.999,if it其實,False,0.0,True,False,90
+155,1066.55,1067.04,0.49,SPEAKER_00,male,0.999,,False,0.0,False,False,91
+156,1073.62,1082.04,8.42,SPEAKER_07,female,0.999,"es como una doble línea de formación al médico, a la sociedad que pide y el sistema que te lo ofrece.",False,0.0,False,False,92
+157,1082.24,1085.4,3.16,SPEAKER_01,male,0.999,Si lo oto hay que ver que el médico se ha receptivo o no.,False,0.0,False,False,93
+158,1085.99,1098.42,12.43,SPEAKER_01,male,0.999,"porque, que yo tengo experiencia salir de todos los colores. Cuando me toca a mi tomar un farm a que tal, yo le digo, no me la tomaré ese. Y no me han llevado la contraria nunca.",False,0.0,False,False,93
+159,1099.27,1109.87,10.6,SPEAKER_01,male,0.999,"Pero sí que ha conocido, o sea, algún familiar que les hemos hecho alguna prova genética, porque le va a tomar determinado farmaco.",False,0.0,False,False,93
+160,1110.56,1114.98,4.42,SPEAKER_01,male,0.999,y a lo mejor tenía una mutación que se no le fuera a ir bien.,False,0.0,False,False,93
+161,1115.54,1123.25,7.71,SPEAKER_01,male,0.999,"y sobremos dicho y el paciente le dice al médico, oye es que yo es que me han dicho que esto no lo voy a llevar bien.",False,0.0,False,False,93
+162,1124.13,1125.32,1.19,SPEAKER_01,male,0.999,¡ draw !,False,0.0,False,False,93
+163,1126.12,1126.71,0.59,SPEAKER_01,male,0.999,Tramado.,False,0.0,False,False,93
+164,1127.8,1128.12,0.32,SPEAKER_01,male,0.999,Get,False,0.0,False,False,93
+165,1128.5,1130.03,1.53,SPEAKER_01,male,0.999,y a mucha gente le da igual.,False,0.0,False,False,93
+166,1130.59,1131.6,1.01,SPEAKER_01,male,0.999,mucha gente nada igual.,True,0.72,False,True,93
+167,1130.88,1164.64,33.76,SPEAKER_06,female,0.999,"És desconociment, total. És un ociment. Evident, ells han apendut a treballar d'una manera i totes les estàs dicint, no. A veure, per això, tindrem que reduir dosis, per exemple. I, sobretot, en l'ancologia, sobretot, és... És una cosa molt complex de implementar, perquè necessitats evidències, jo penso com un col o... No, ja no un col, o qualquè... Qualquè des... incluso en atenció en primària, que realment li digues. És que a d'anar no, l'està dosis, tienes que darle la mitad.",True,31.59,True,True,94
+168,1133.05,1133.96,0.91,SPEAKER_01,male,0.999,el conocimiento.,False,0.0,True,False,95
+169,1145.98,1146.75,0.77,SPEAKER_00,male,0.999,"Yo, easiest!",False,0.0,False,False,96
+170,1165.76,1168.12,2.36,SPEAKER_06,female,0.999,"y entonces, evidentemente, de primeras...",False,0.0,False,False,97
+171,1168.34,1173.06,4.72,SPEAKER_06,female,0.999,...no lo van a hacer a no ser que tú les hayas convencido... ...y tengan muy claro el porqué lo van a hacer.,False,0.0,False,False,97
+172,1173.06,1199.42,26.36,SPEAKER_07,female,0.999,"En oncología, por ejemplo, las recciones adversas o las toxicidades, que al final lo es lo que ha hablado. Cuando hablamos de las primeras líneas, según las líneas son como tratamientos que se van a un paciente oncológico, se le da uno. No le funciona, pues, hay una segunda línea. Entonces, al final, yo siempre pienso van acumulando, hay fármacos. Si se ajustará mejor lado, sí, como has dicho, también entiendo que la toxicidad sería muchísimo menor, o sea que tiene...",True,21.72,False,True,98
+173,1177.7,1178.75,1.05,SPEAKER_06,female,0.999,al final lo que...,False,0.0,True,False,99
+174,1200.0,1200.87,0.87,SPEAKER_07,female,0.999,"Eso es así, ¿no?",False,0.0,False,False,100
+175,1200.87,1217.01,16.14,SPEAKER_06,female,0.999,"El ejemplo del depeide que comentaba Luis, que puede ser hasta letal, evidentemente, aunque sea un porcentaje muy bajo sí, pero te puede tocar a ti, como yo siempre lo digo.",False,0.0,False,False,101
+176,1217.01,1218.47,1.46,SPEAKER_01,male,0.999,"y no levanta la mano, quédelo.",False,0.0,False,False,102
+177,1219.98,1222.0,2.02,SPEAKER_04,female,0.999,,False,0.0,False,False,103
+178,1223.65,1230.66,7.01,SPEAKER_04,female,0.999,"y que se podían ver geneticamente para a la hora de tomar como el medicamento, como lo lo mojaba pero comenz是不是 cuando loieteё lo genial?, no tom инoundלion earth",False,0.0,False,False,103
+179,1231.26,1231.74,0.48,SPEAKER_04,female,0.999,Take,False,0.0,False,False,103
+180,1232.58,1234.77,2.19,SPEAKER_04,female,0.999,Cuando has dicho que directamente te podía andar.,False,0.0,False,False,103
+181,1235.28,1239.18,3.9,SPEAKER_04,female,0.999,una cantidad específica sin tener que estar probando.,False,0.0,False,False,103
+182,1239.31,1245.32,6.01,SPEAKER_01,male,0.999,"Sí, o sea, esto normalmente cuando... en el caso de la depresión te dijeron una depresión.",False,0.0,False,False,104
+183,1245.56,1252.34,6.78,SPEAKER_01,male,0.999,El médico elige un fármaco y ese fármaco lleva una dosis de inicio que se estándar.,False,0.0,False,False,104
+184,1253.27,1256.78,3.51,SPEAKER_01,male,0.999,entonces son tipo de fármacos en los que,False,0.0,False,False,104
+185,1257.25,1268.09,10.84,SPEAKER_01,male,0.999,"No és aquesta quantitat la que he de tomar si o si, i ja està, que hi ha gent que pot estar a necessitar tres vegades més, o gent que necessita la mitja.",False,0.0,False,False,104
+186,1268.41,1276.98,8.57,SPEAKER_01,male,0.999,"Entonces es una dosificación que se va ajustando en base al ensayo error, pero con cada paciente.",False,0.0,False,False,104
+187,1277.35,1300.65,23.3,SPEAKER_01,male,0.999,"e são pacientas aos que só lem ver, pois cada, como se está muito mal, igual a cada semana, mas normalmente nos vão a ver cada mês ou 2 meses. Então, se nos dá uma dosis e prova, e logo dizer paciente, e pff, no, eu acho que é igual. Então, vamos a duplicarlo, e llegan, temen hasta um límite, por todos esses tipos de medicamentos, temen um rango de hacia abajo, hacia arriba.",False,0.0,False,False,104
+188,1300.94,1304.08,3.14,SPEAKER_01,male,0.999,"Entonces, ¿cómo se puede saber? Pues sabemos...",False,0.0,False,False,104
+189,1304.6,1307.88,3.28,SPEAKER_01,male,0.999,que genes son los que metabolizan esos fármacos.,False,0.0,False,False,104
+190,1308.69,1329.0,20.31,SPEAKER_01,male,0.999,"Então, se após a vista de que a Tau-Lacos se ensañado, que dosis e que darle en función de como metabolice el paciente, el fármaco. Então, se no quer dizer que se asocia lo real, pero si que va a llegar antes, a esa dosis en la que le va a hacer un buen efecto. No sé, si é só que te refiere.",False,0.0,False,False,104
+191,1329.0,1335.87,6.87,SPEAKER_04,female,0.999,"Pero eso no también divendría como mentalmente, como está el paciente, o es solamente geniticamente.",False,0.0,False,False,105
+192,1336.46,1339.67,3.21,SPEAKER_04,female,0.999,No depende tanto de cómo él es su condición mental.,False,0.0,False,False,105
+193,1340.9,1354.05,13.15,SPEAKER_01,male,0.999,"Va depender de tot, la genètica, simplement és una ràmenda més que te'n va ajudar a tenir un millor tratament. Però no ho és tot, sobretot en una depresió.",False,0.0,False,False,106
+194,1354.06,1354.08,0.02,SPEAKER_01,male,0.999,,False,0.0,False,False,106
+195,1354.35,1364.29,9.94,SPEAKER_01,male,0.999,"Tu vas a necesitar otra serie de cosas, vas a tener una terapia cognitiva, si vas a un psicólogo por mucho mejor, pero farmacológicamente.",False,0.0,False,False,106
+196,1364.71,1373.35,8.64,SPEAKER_01,male,0.999,"toda esa variabilidad que hay porque empezamos con una dosis y se en función de como veamos, vamos modificando es un son unos casos que nos podemos acortar.",False,0.0,False,False,106
+197,1374.47,1425.8,51.33,SPEAKER_06,female,0.999,"L'Aziàs. I aquí queden clar els dos beneficios. Pots un lado es el beneficio para el paciente que va a responder antes en mejorar la calidad de vida y el beneficio para el sistema nacional de salud que va a evitar ser las cinco citas previas para lo justo de las dosis. Esas son los dos, digamos, económico y de calidad de vida del paciente, que yo creo que también es un punto... Volvemos el punto importante de lo que es la medicina personal de precisión, no solo mejorar la calidad de vida, sino también hacerlo mucho más costefectivo y que sea una ahorra también para el sistema de salud. O no tanto en ahorros, sino optimizar los recursos existentes para quien realmente los necesita y no darselos, evitando consultas innecesarias y se pueden ajustar a priori. Esto, yo creo que es un poco el punto.",False,0.0,False,False,107
+198,1425.8,1426.53,0.73,SPEAKER_07,female,0.999,level up.,False,0.0,False,False,108
+199,1427.15,1427.47,0.32,SPEAKER_07,female,0.999,,False,0.0,False,False,108
+200,1428.47,1430.71,2.24,SPEAKER_07,female,0.999,"αυτά ξεκθεζε remβάτητε που σχελε έκανατεêu4 forgiveness ώστε gegευωρεί experiencing this, φτι Most ξελεσετε το εμπλικό προσομάσια όκι ήταν εγεραυτό έρηνορα.ist I.",False,0.0,False,False,108
+201,1430.91,1449.09,18.18,SPEAKER_02,male,0.999,"una pregunta sobre la inversión de los pármacos. El pármaco tiene un bien con el caso de que si el presentaje de impresciso es muy alto, como a partir de que presentarse es el retirado de la meta, para que se entrenan bien nada más de cada 20 personas. Realmente rentable.",False,0.0,False,False,109
+202,1450.03,1452.43,2.4,SPEAKER_01,male,0.999,"por mi gracias, una muy buena pregunta.",False,0.0,False,False,110
+203,1452.88,1463.36,10.48,SPEAKER_01,male,0.999,"porque, al principio de los años de horneco, no empezó, así, un poco, esto era la farmacojenética. Yo creo que muchas empresas farmacéuticas.",False,0.0,False,False,110
+204,1464.02,1470.86,6.84,SPEAKER_01,male,0.999,"Vieron la faro cogenética como un peligro, porque decía, claro, si yo ha con un producto al mercado.",False,0.0,False,False,110
+205,1471.23,1476.98,5.75,SPEAKER_01,male,0.999,"y va para un tratamiento, mis potenciales usuarios son X miles de pacientes.",False,0.0,False,False,110
+206,1477.61,1491.27,13.66,SPEAKER_01,male,0.999,"si, si, caro, si yo tengo un terje genético entre medias, que va a determinar que solamente el 5% de esa población es al que le va a hacer efecto, no tiene mucho no, mis beneficios van a bajar.",False,0.0,False,False,110
+207,1491.58,1492.2,0.62,SPEAKER_01,male,0.999,But,False,0.0,False,False,110
+208,1492.69,1500.56,7.87,SPEAKER_01,male,0.999,"Con el tiempo, todas las farmacéuticas han visto que eso realmente es una oportunidad. ¿Por qué? Porque en el desarrollo de los fármacos...",False,0.0,False,False,110
+209,1500.91,1504.71,3.8,SPEAKER_01,male,0.999,si... si gastan muchísimo tiempo y muchísimo dinero.,False,0.0,False,False,110
+210,1505.52,1508.72,3.2,SPEAKER_01,male,0.999,"Y cabos, si una farmacéutica desarrolla a un farmaco.",False,0.0,False,False,110
+211,1509.18,1513.77,4.59,SPEAKER_01,male,0.999,y ve que ahí solamente el 5% responde.,False,0.0,False,False,110
+212,1514.44,1517.63,3.19,SPEAKER_01,male,0.999,"seguramente se farmaco, acaben la basura",False,0.0,False,False,110
+213,1518.48,1522.41,3.93,SPEAKER_01,male,0.999,pero si es capaz de identificar que 5% va a responder,False,0.0,False,False,110
+214,1522.92,1524.84,1.92,SPEAKER_01,male,0.999,És un farm que va salir al mercat.,False,0.0,False,False,110
+215,1525.72,1539.27,13.55,SPEAKER_01,male,0.999,"Jo crec que hauria de canviar la visió de les empreses farmàstiques i que és una ventatge per a tots, perquè va ser completament dirigida a aquells pacients que realment se van beneficiar.",False,0.0,False,False,110
+216,1540.25,1540.67,0.42,SPEAKER_02,male,0.999,Gracias.,False,0.0,False,False,111
+217,1542.98,1562.05,19.07,SPEAKER_00,male,0.999,"Yo tenía una pregunta para la medicina personalizada cuando se centra en enfermedades raras. ¿Cómo afronta eso si no hay estudios previos o no han podido ver genomas igual que a esos? Entonces, ¿qué hace la medicina personalizada en esos casos?",False,0.0,False,False,112
+218,1564.11,1641.95,77.84,SPEAKER_05,female,0.999,"El primer projecte impact, el que hem parlat d'anons, que comentaven a les seves inclusions pacients, primer, per a impact còrteres, pacients, no pacients, individuos que donaven o que creen formar part del estudi. Però d'entro impact genòmica, una de les eges o working groups, llamar-lo és estudi de frema errares. Des de hace any, de hecho hay consortios, el ciberer, que es una entidad, que es fomentar, el estudi de frema errar, lo que se está haciendo es que cuenciar, a tanto al paciente, como a sus familiares, para poder diagnosticar mejor las alteraciones asociadas. Porque exactamente lo que tu acabes de identificar quedan como huérfanas, es decir, ocurre muy poco porcentaje, probablemente no sepas cómo tratarlo, porque tampoco es un beneficio para muchas farmacéuticas, entonces he hecho un encapiedres de hace ya, o ciberer, no se cuánto tiene, yo creo, más de los primeros. Pero 15, 20 años, os han muchos años de secuenciar a los pacientes, hacer un whole genome sequencing, que es todo su genoma a sus familiares, y ahora en empaje genómica, cuantos serán a mil incorporados, el distanciamiento de frema errarles.",True,1.45,False,True,113
+219,1640.5,1650.74,10.24,SPEAKER_06,female,0.999,"A este estat l'olfgame de la realitat, però les decisions que concludes Maraccietes rears del candidateur i meatsi todos aquí... Amb elsỉge beneficie Saudis, un dels godísels esferedades que tenen una raó amb el que el ej dan. A nosaltres, s'hauria d'anar a la reegionachocord. Va fer la prosthica de les Ei, es soluja als resultats de lesrenors . De les volcanes es van veure reflexores aillary. Les rodejues de roses de la sabençocrà erenats boa쿯,",True,0.54,True,True,114
+220,1650.2,1691.06,40.86,SPEAKER_05,female,0.999,"Sí. I, d'acord, és un poc... És aquesta associació, si algú entén a algun familiar o conecido o no diagnosticada adequament que algun tipus de fermer rara és un lloguer donde uno la puede acceder i també preguntar d'enters hospitals o hi té un nostre diagnóstico i hi ha possibilitat de ser coincident entre a forma parte de estudios en la fonda d'investigació el que pretende que és que en el fond formen part de la rutina, que és el que venim aquí, quan vas a rutina, és la típica pregunta que se ha fet, però forma a part d'investigació. Aïll, la genètica és clave, perquè són fermeres genètiques. I si hi ha molts necessitats i vas a nivell mundial, també, per a sequenciar.",False,0.0,True,False,115
+221,1692.85,1702.47,9.62,SPEAKER_07,female,0.999,"Pues cierro con la pregunta, presente o futuro, que ahora volveremos, en cuanto años pensáis que será una realidad en España, la medicina personal dice de prefición.",False,0.0,False,False,116
+222,1703.9,1721.77,17.87,SPEAKER_05,female,0.999,"Jo crec que ja està. Crec que el que passa és formar part, el que no falta és ingressar la maquinaria, que allà es flujo, i que hem quedat els 3 i totes i la formació de professionals. És el beneficio, clar?",False,0.0,False,False,117
+223,1722.11,1766.54,44.43,SPEAKER_05,female,0.999,"Fa falta començar també a la part més política de govern de una inversió clara, perquè ja sabés les aludes muy costosa i és implica una major inversió, se reducen les costes, però fa tant gràcia. Llavors, en algunes casos per una xarxa, ja m'he dit a persona que ha estat usando la, vam dir informació genòmica. Però jo, jo, però en 10 anys, tenen que els ciutats no es coneixen millor que això és possible, que això seria un primer èxit, i que també els sanitaris poden entendre que és el que estan fent, però que sobretot les seurementes són aquí, però jo crec que és va ser que la vam saber, jo espero.",False,0.0,False,False,117
+224,1766.71,1768.28,1.57,SPEAKER_05,female,0.999,El cervell no t'ha tingut.,False,0.0,False,False,117
+225,1768.28,1774.45,6.17,SPEAKER_01,male,0.999,"yo estoy a su entente de acuerdo, yo creo que es presente, de hecho, es que ya está implementado.",False,0.0,False,False,118
+226,1774.79,1785.9,11.11,SPEAKER_01,male,0.999,"pero la medicina personalizada que vamos a ver dentro de 15 años no se va a aparecer en nada, a la que tenemos implementada ahora, es decir, el crecimiento va a ser espectacular.",False,0.0,False,False,118
+227,1786.77,1815.07,28.3,SPEAKER_06,female,0.999,"Sí, yo estoy de acuerdo con ellos también. Creo que es presente, que vamos a despacio. Todas las piezas están ahí, hay que encaje el futlen, ¿no? Estamos trabajando en los diferentes partes necesarias y creo que en unos años lo veremos, veremos ellos lo verán también y quizá tendráis que acabarés prescribiréis o veréis a vuestros pacientes con toda esta información en las historias clínicas electrónicas que os ayudaran a hacer una mejor medicina.",False,0.0,False,False,119
+228,1815.39,1838.21,22.82,SPEAKER_06,female,0.999,"I jo també veig que jo també crec que la que ha vist de les diferents parles del futur, jo crec que realment, des de mi punt de vista, és més present que futur. No tot el bé que ens volia, però que estem enlloc, i que contem com nosaltres també, per aquestes també serà així, així que n'agrada.",False,0.0,False,False,119
+229,1838.21,1839.83,1.62,SPEAKER_07,female,0.999,los muchis más vacías a los tres.,False,0.0,False,False,120
+230,1840.52,1841.46,0.94,SPEAKER_07,female,0.999,"Well, most of...",False,0.0,False,False,120

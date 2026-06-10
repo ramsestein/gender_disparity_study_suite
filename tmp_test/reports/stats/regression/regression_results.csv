@@ -1,0 +1,3 @@
+model,error
+logit_interrupts,Pandas data cast to numpy dtype of object. Check input data with np.asarray(data).
+ols_duration,Pandas data cast to numpy dtype of object. Check input data with np.asarray(data).
